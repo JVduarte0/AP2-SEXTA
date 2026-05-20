@@ -1,16 +1,67 @@
-# React + Vite
+AP2 - Catálogo Interativo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto desenvolvido em React para a avaliação prática AP2.
 
-Currently, two official plugins are available:
+A aplicação consome dados de uma API pública e apresenta os itens de forma interativa, permitindo busca e visualização dinâmica dos dados.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Funcionalidades
 
-## React Compiler
+- Listagem de itens da API
+- Sistema de busca e filtro
+- Componentização com React
+- Gerenciamento de estado com useState
+- Requisições HTTP com useEffect
+- Custom Hook para consumo da API
+- Formulário controlado
+- Estilização responsiva com Tailwind CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Tecnologias Utilizadas
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- JavaScript
+- Tailwind CSS
+- HTML5
+- CSS3
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Instalação e Execução
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/JVduarte0/AP2-SEXTA.git
+```
+
+Acesse a pasta do projeto:
+
+```bash
+cd AP2-SEXTA
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+Execute o projeto:
+
+```bash
+npm run dev
+```
+
+API Utilizada
+
+API:
+https://pokeapi.co/
+
+Endpoint utilizado:
+https://pokeapi.co/api/v2/pokemon
+
+
+
+
+
+## Autor
+
+João Duarte
