@@ -62,6 +62,6 @@ https://pokeapi.co/api/v2/pokemon
 
 
 
-## Autor
+ Autores
 
-João Duarte
+João Duarte e Edmo Cunha
